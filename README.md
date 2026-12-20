@@ -2,22 +2,13 @@
 
 A frontend replica of Amazon's website, independently developed using HTML, CSS, and JavaScript.
 
-The goal of this project was to recreate Amazon's website interface while writing the implementation from scratch. Although the overall design and layout closely resemble Amazon, the HTML structure, CSS styling, component-like card layouts, and JavaScript code were written using my own coding approach and implementation style.
+The goal of this project was to recreate Amazon's website interface while writing the implementation from <b>scratch</b>. Although the overall design and layout closely resemble Amazon, the HTML structure, CSS styling, component-like card layouts, and JavaScript code were written using my own coding approach and implementation style.
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-
-## Features
-
-- Amazon-inspired website interface
-- Navigation bar and search functionality UI
-- Product cards with custom styling
-- Product listing layouts
-- Custom HTML structure and CSS implementation
-- JavaScript-based interactions (where implemented)
 
 ## Development Approach
 
@@ -34,7 +25,7 @@ amazon-clone/
 ├── index.html
 ├── style.css
 ├── script.js
-└── images/
+└── images..
 ```
 
 ## How to Run
@@ -42,7 +33,7 @@ amazon-clone/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/amazon-clone.git
+   git clone https://github.com/kirantejadepu/eCommerceClone.git
    ```
 
 2. Open the project folder.
